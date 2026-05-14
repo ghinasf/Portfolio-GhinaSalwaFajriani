@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1c1c1c; /* Hitam elegan */
+  --color-secondary: #5c5c5c; /* Abu muda / medium */
+  --color-accent: #d5c3b1; /* Soft beige */
+  --color-accent-light: #eee9e3; /* Cream */
+  --color-background: #faf8f5; /* Putih tulang / natural */
+  --color-surface: #ffffff; /* Putih murni */
+  --color-surface-hover: #f5f5f5; /* Abu sangat muda */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+}
