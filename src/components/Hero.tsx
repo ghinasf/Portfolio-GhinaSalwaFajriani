@@ -25,12 +25,12 @@ export default function Hero() {
               Ghina Salwa Fajriani
             </h1>
             <h2 className="text-xl md:text-2xl text-secondary font-medium">
-              Digital Marketing & Business Analysis Enthusiast
+              Business Operations & Data Analysis Enthusiast
             </h2>
           </div>
           
           <p className="text-secondary leading-relaxed max-w-2xl text-lg">
-            Mahasiswa Semester 8 Teknik Informatika dengan ketertarikan pada strategi pemasaran digital, analisis data bisnis, dan pengembangan konten kreatif. Berfokus pada penerapan pemasaran berbasis data untuk menciptakan solusi inovatif dan mendukung pertumbuhan bisnis melalui integrasi teknologi dan strategi pemasaran.
+            Lulusan S1 Teknik Informatika dengan keahlian di bidang manajemen operasional, analisis data, dan strategi digital. Berpengalaman langsung dalam mengelola administrasi, database, dan digitalisasi alur kerja perusahaan. Antusias untuk terus menghadirkan solusi berbasis data yang efisien dan mendukung pertumbuhan bisnis secara berkelanjutan.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-4">

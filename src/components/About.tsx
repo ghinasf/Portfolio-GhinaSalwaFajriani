@@ -7,23 +7,23 @@ export default function About() {
   const focuses = [
     {
       icon: <TrendingUp className="w-6 h-6 text-accent" />,
-      title: "Digital Marketing",
-      description: "Menerapkan strategi pemasaran digital untuk meningkatkan brand awareness dan engagement."
+      title: "Business Data Analysis",
+      description: "Menganalisis data operasional dan tren bisnis untuk menghasilkan insight yang akurat dan actionable."
     },
     {
       icon: <Search className="w-6 h-6 text-accent" />,
-      title: "Business Data Analysis",
-      description: "Menganalisis data bisnis dan riset pasar untuk menghasilkan insight yang actionable."
+      title: "Operations Management",
+      description: "Mengelola administrasi, alur kerja, dan pengelolaan database secara sistematis untuk efisiensi bisnis."
     },
     {
       icon: <Lightbulb className="w-6 h-6 text-accent" />,
-      title: "Creative Content",
-      description: "Mengembangkan konten kreatif yang menarik dan relevan dengan target audiens."
+      title: "Digital Marketing",
+      description: "Menerapkan strategi pemasaran digital, manajemen afiliasi, serta kurasi kreator yang efektif."
     },
     {
       icon: <MonitorSmartphone className="w-6 h-6 text-accent" />,
       title: "Tech-Business Integration",
-      description: "Menjembatani solusi teknologi dengan kebutuhan strategi bisnis yang efektif."
+      description: "Menjembatani solusi teknologi dan digitalisasi sistem untuk mendukung kebutuhan operasional perusahaan."
     }
   ];
 
@@ -41,10 +41,10 @@ export default function About() {
             className="space-y-6 text-secondary text-lg leading-relaxed"
           >
             <p>
-              Sebagai mahasiswa Teknik Informatika, saya memadukan pemahaman teknis dengan strategi bisnis. Saya percaya bahwa keputusan bisnis terbaik selalu lahir dari perpaduan antara analisis data yang kuat dan kreativitas.
+              Sebagai lulusan Teknik Informatika, saya memadukan pemahaman teknis dengan strategi operasional dan bisnis. Saya percaya bahwa keputusan terbaik selalu lahir dari perpaduan antara analisis data yang kuat, ketelitian administrasi, dan eksekusi yang terstruktur.
             </p>
             <p>
-              Fokus utama saya adalah mengoptimalkan teknologi untuk pemasaran digital, merancang kampanye berbasis data, dan membantu perusahaan mencapai pertumbuhan bisnis yang terukur serta inovatif.
+              Fokus utama saya adalah mengoptimalkan manajemen operasional, mengelola analisis data bisnis, serta mendukung perusahaan mencapai pertumbuhan yang efisien dan terukur.
             </p>
           </motion.div>
 
